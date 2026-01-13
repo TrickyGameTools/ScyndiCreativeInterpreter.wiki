@@ -1,3 +1,6 @@
+Sys is a module that contains SCI's core feature ("Sys" being short for "System").
+Likely the most required module in all of SCI.
+
 Overview of the functions that come with "Libs/SCI/Sys"
 
 
